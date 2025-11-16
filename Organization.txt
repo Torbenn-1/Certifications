@@ -1,0 +1,45 @@
+.
+├── certufications
+│   └── Certifications
+│       ├── ACADITI
+│       │   ├── Game - HH_Certificado.pdf
+│       │   ├── Hardware Hacking - BadUSB com Attiny85_Certificado.pdf
+│       │   ├── Hardware Hacking - BadUSB RFID_NFC_Certificado.pdf
+│       │   ├── Hardware Hacking - Materiais Utilizados_Certificado.pdf
+│       │   ├── Hardware Hacking - RF433MHz_Certificado.pdf
+│       │   └── Módulo 02 - BadUSB com ATMega32u4_Certificado.pdf
+│       ├── Darktrace
+│       ├── Eventos Brasil
+│       │   └── Roadsec_2022_Certificado Piter Dixon.pdf
+│       ├── FIAP
+│       │   ├── Linux FIAP.png
+│       │   └── Python FIAP.png
+│       ├── Graduação
+│       │   └── diploma.pdf
+│       ├── Idiomas
+│       │   └── EF SET Certificate.pdf
+│       ├── Illumio
+│       │   └── Illumio01.pdf
+│       ├── OSINT
+│       │   └── OSINT.pdf
+│       ├── Siem
+│       │   └── Rapid7
+│       │       └── RTSP-Foundation_Certification.pdf
+│       ├── TCM
+│       └── Udemy
+│           ├── jpg
+│           │   ├── Curso de Bootstrap - Completo, Prático e Responsivo.jpg
+│           │   ├── Curso de Python Apps para Android, iOS, Linx, Win, e Mac.jpg
+│           │   ├── Curso Programador Web 2.0 Moderno 2022 Python, Django, React.jpg
+│           │   ├── Curso Web Frontend Fundamentos HTML CSS JS + de 10 Projetos.jpg
+│           │   └── Testes funcionais com Selenium WebDriver Do básico ao GRID.jpg
+│           └── PDFS
+│               ├── Curso de Bootstrap - Completo, Prático e Responsivo.pdf
+│               ├── Curso de Python Apps para Android.pdf
+│               ├── Curso Programador Web 2.0 Moderno 2022 Python, Django, React.pdf
+│               ├── Curso Web Frontend Fundamentos HTML, CSS e JS + 10 Projetos.pdf
+│               └── Testes funcionais com Selenium WebDriver Do básico ao GRID.pdf
+├── Organization.txt
+└── README.md
+
+17 directories, 26 files
