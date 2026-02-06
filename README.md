@@ -5,17 +5,31 @@
 
 __________________________________________________________________________________________________________________________________________________________________________________________
 
+<h3>CTI/TI</h3>
+
+<ol>
+    
+    <li><a href="https://lnkd.in/dJa5nntE">Introduction to Dark Web Operations (Security Blue Team)</a></li>
+    <li><a href="https://lnkd.in/dV9THhxz">CYBER THREAT INTELLIGENCE 101 (arcX)</a></li>
+    <li><a href="https://elearning.securityblue.team/home/courses/free-courses/introduction-to-threat-hunting#description">Introduction to Threat Hunting (Security Blue Team)</a></li>
+
+</ol>
+
+
+__________________________________________________________________________________________________________________________________________________________________________________________
+
 <h3>OSINT</h3>
 
 <ol>
-    <li><a href="https://lnkd.in/dmXeRk7w">Introduction to OSINT (Security Blue Team)</a></li>
-    <li><a href="https://lnkd.in/dJa5nntE">Introduction to Dark Web Operations (Security Blue Team)</a></li>
-    <li><a href="https://lnkd.in/dV9THhxz">CYBER THREAT INTELLIGENCE 101 (arcX)</a></li>
     <li><a href="https://lnkd.in/duw_uuNx">Open-source Intelligence (Basel Institute on Governance)</a></li>
     <li><a href="https://lnkd.in/dk8XkmjN">Betrayal (Kase scenario)</a></li>
     <li><a href="https://lnkd.in/deY6WTee">Maltego for Cybercrime Investigations (Maltego)</a></li>
     <li><a href="https://lnkd.in/dnmw5eVG">Osint Workshop (Cyber Institute)</a></li>
+    <li><a href="https://elearning.securityblue.team/home/courses/free-courses/introduction-to-digital-forensics#description">Introduction to Digital Forensics (Security Blue Team)</a></li>
+    <li><a href="https://elearning.securityblue.team/home/courses/free-courses/introduction-to-vulnerability-management#description">Introduction to Vulnerability Management (Security Blue Team)</a></li>
+    <li><a href="https://elearning.securityblue.team/home/courses/free-courses/introduction-to-network-analysis#description">Introduction to Network Analysis (Security Blue Team)</a></li>
 </ol>
+
 
 
 __________________________________________________________________________________________________________________________________________________________________________________________
