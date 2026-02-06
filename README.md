@@ -8,11 +8,11 @@ ________________________________________________________________________________
 <h3>CTI/TI</h3>
 
 <ol>
+   <li><a href="https://lnkd.in/dJa5nntE">Introduction to Dark Web Operations (Security Blue Team)</a></li>
+   <li><a href="https://lnkd.in/dV9THhxz">CYBER THREAT INTELLIGENCE 101 (arcX)</a></li>
+   <li><a href="https://elearning.securityblue.team/home/courses/free-courses/introduction-to-threat-hunting#description">Introduction to Threat Hunting (Security Blue Team)</a></li>
+ 
     
-    <li><a href="https://lnkd.in/dJa5nntE">Introduction to Dark Web Operations (Security Blue Team)</a></li>
-    <li><a href="https://lnkd.in/dV9THhxz">CYBER THREAT INTELLIGENCE 101 (arcX)</a></li>
-    <li><a href="https://elearning.securityblue.team/home/courses/free-courses/introduction-to-threat-hunting#description">Introduction to Threat Hunting (Security Blue Team)</a></li>
-
 </ol>
 
 
