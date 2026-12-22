@@ -48,19 +48,19 @@ ________________________________________________________________________________
 
 
 
-| Plataforma SIEM | Principais Certificações | Linguagem / Foco Técnico | Preço (USD) | Tempo de Prova | Onde Tirar / Inscrição |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **IBM Security QRadar** | • IBM Certified Associate - QRadar SIEM V7.5 (`C9006200`)<br>• IBM Certified Analyst - QRadar SIEM V7.5 (`C1000-162`)<br>• Deployment Professional (`C1000-163`) | **AQL**, regras de correlação, arquitetura on-prem/híbrida e *flows* | US$ 200 por exame | 90 min | [IBM Training / Pearson VUE](https://www.ibm.com/training/certification/ibm-certified-analyst-security-qradar-siem-v75-C9005200) |
-| **Splunk (Cisco)** | • Splunk Certified Cybersecurity Defense Analyst<br>• Splunk Certified Cybersecurity Defense Engineer<br>• Enterprise Security Certified Admin (*Legacy*) | **SPL**, *Enterprise Security*, *dashboards*, alertas e investigação | US$ 130 por exame | 75 min | [Splunk Certifications / Pearson VUE](https://splunk.com) |
-| **CrowdStrike Falcon Next-Gen** | • CrowdStrike Certified SIEM Analyst (**CCSA**)<br>• CrowdStrike Certified SIEM Engineer (**CCSE**) | **CQL** (LogScale), ingestão de logs, *parsers* e *workflows* | US$ 250 por exame | 90 min | [CrowdStrike University](https://crowdstrike.com) |
-| **Microsoft Sentinel** | • Microsoft Certified: Security Operations Analyst Associate (**SC-200**) | **KQL**, Microsoft Sentinel, Defender XDR e *playbooks* Logic Apps | US$ 165 | 120 min | [Microsoft Learn / Pearson VUE](https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/) |
-| **Google Security Operations** | • Google Cloud Professional Security Operations Engineer | **YARA-L**, Chronicle SIEM, SOAR, *threat hunting* e Mandiant | US$ 200 | 120 min | [Google Cloud Certification](https://google.com) |
-| **Cortex XSIAM** | • Palo Alto Networks Certified XSIAM Analyst<br>• Palo Alto Networks Certified XSIAM Engineer | **XQL**, automação de SOC, correlação e resposta autônoma | US$ 250 por exame | 90 min | [Palo Alto Networks / Pearson VUE](https://paloaltonetworks.com) |
-| **Securonix Unified Defense** | • Securonix UDS Cyber Defense Analyst<br>• Securonix UDS SaaS Administrator | **Spotter**, UEBA, casos de uso TDIR e arquitetura Snowflake | Sob consulta (vinculado a cliente/parceiro) | Variável por trilha | [Securonix Academy](https://securonix.com) |
-| **Exabeam** | • Trilhas de habilitação técnica Exabeam (Analyst & Admin) | UEBA, *Smart Timelines*, detecção de *insider threats* | Sob consulta (via portal de cliente/parceiro) | Variável por módulo | [Exabeam Community / Training](https://exabeam.com) |
-| **Fortinet FortiSIEM** | • Fortinet FortiSIEM Analyst<br>• Fortinet FortiSIEM Administrator | Regras, CMDB integrado, logs de rede/OT e ecossistema Fortinet | ~US$ 200 por exame | 60 a 90 min | [Fortinet Training Institute / Pearson VUE](https://fortinet.com) |
-| **Elastic Security / Wazuh** | • **Elastic:** Elastic Certified SIEM Analyst<br>• **Wazuh:** Sem certificação oficial de prova fechada | **ES\|QL / KQL**, Kibana, *beats/agents* e *detection rules* | **Elastic:** US$ 400<br>**Wazuh:** N/A (apenas treinamentos) | **Elastic:** 120 min (prática)<br>**Wazuh:** N/A | [Elastic Training](https://elastic.co) / [Wazuh Training](https://wazuh.com) |
 
+| Plataforma SIEM | Principais Certificações | Preço (USD) | Tempo de Prova | Onde Tirar / Inscrição |
+| :--- | :--- | :--- | :--- | :--- |
+| **Rapid7 InsightIDR** | • Rapid7 InsightIDR Certified Specialist | US$ 215 | 120 min | [Rapid7 Academy](https://rapid7.com) |
+| **IBM Security QRadar** | • IBM Certified Associate - QRadar SIEM V7.5 (`C9006200`)<br>• IBM Certified Analyst - QRadar SIEM V7.5 (`C1000-162`)<br>• Deployment Professional (`C1000-163`) | US$ 200 por exame | 90 min | [IBM Training / Pearson VUE](https://ibm.com) |
+| **Splunk (Cisco)** | • Splunk Certified Cybersecurity Defense Analyst<br>• Splunk Certified Cybersecurity Defense Engineer<br>• Enterprise Security Certified Admin (*Legacy*) | US$ 130 por exame | 75 min | [Splunk Certifications / Pearson VUE](https://splunk.com) |
+| **CrowdStrike Falcon Next-Gen** | • CrowdStrike Certified SIEM Analyst (**CCSA**)<br>• CrowdStrike Certified SIEM Engineer (**CCSE**) | US$ 250 por exame | 90 min | [CrowdStrike University](https://crowdstrike.com) |
+| **Microsoft Sentinel** | • Microsoft Certified: Security Operations Analyst Associate (**SC-200**) | US$ 165 | 120 min | [Microsoft Learn / Pearson VUE](https://microsoft.com) |
+| **Google Security Operations** | • Google Cloud Professional Security Operations Engineer | US$ 200 | 120 min | [Google Cloud Certification](https://google.com) |
+| **Cortex XSIAM** | • Palo Alto Networks Certified XSIAM Analyst<br>• Palo Alto Networks Certified XSIAM Engineer | US$ 250 por exame | 90 min | [Palo Alto Networks / Pearson VUE](https://paloaltonetworks.com) |
+| **Securonix Unified Defense** | • Securonix UDS Cyber Defense Analyst<br>• Securonix UDS SaaS Administrator | Sob consulta (cliente/parceiro) | Variável por trilha | [Securonix Academy](https://securonix.com) |
+| **Fortinet FortiSIEM** | • Fortinet FortiSIEM Analyst<br>• Fortinet FortiSIEM Administrator | ~US$ 200 por exame | 60 a 90 min | [Fortinet Training Institute / Pearson VUE](https://fortinet.com) |
+| **Elastic Security / Wazuh** | • **Elastic:** Elastic Certified SIEM Analyst<br>• **Wazuh:** Sem certificação oficial de prova fechada | **Elastic:** US$ 400<br>**Wazuh:** N/A | **Elastic:** 120 min<br>**Wazuh:** N/A | [Elastic Training](https://elastic.co) / [Wazuh Training](https://wazuh.com) |
 
 
 
