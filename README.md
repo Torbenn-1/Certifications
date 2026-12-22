@@ -1,5 +1,9 @@
 # Certifications
 
+Piter Dixon. Lista de certificações SIEM, cloud e gerais.
+
+> Tudo que está neste README ainda vai ser tirado ou renovado.
+
 <!--
 <h2>Certifications That i need to take until the end of the year </h2>
 
@@ -46,107 +50,41 @@ ________________________________________________________________________________
 
 -->
 
+## SIEM
 
-
-
-| Plataforma SIEM | Principais Certificações | Preço (USD) | Tempo de Prova | Onde Tirar / Inscrição |
+| Plataforma | Certificações | Preço | Tempo | Inscrição |
 | :--- | :--- | :--- | :--- | :--- |
-| **Rapid7 InsightIDR** | • Rapid7 InsightIDR Certified Specialist | US$ 215 | 120 min | [Rapid7 Academy](https://rapid7.com) |
-| **IBM Security QRadar** | • IBM Certified Associate - QRadar SIEM V7.5 (`C9006200`)<br>• IBM Certified Analyst - QRadar SIEM V7.5 (`C1000-162`)<br>• Deployment Professional (`C1000-163`) | US$ 200 por exame | 90 min | [IBM Training / Pearson VUE](https://ibm.com) |
-| **Splunk (Cisco)** | • Splunk Certified Cybersecurity Defense Analyst<br>• Splunk Certified Cybersecurity Defense Engineer<br>• Enterprise Security Certified Admin (*Legacy*) | US$ 130 por exame | 75 min | [Splunk Certifications / Pearson VUE](https://splunk.com) |
-| **CrowdStrike Falcon Next-Gen** | • CrowdStrike Certified SIEM Analyst (**CCSA**)<br>• CrowdStrike Certified SIEM Engineer (**CCSE**) | US$ 250 por exame | 90 min | [CrowdStrike University](https://crowdstrike.com) |
-| **Microsoft Sentinel** | • Microsoft Certified: Security Operations Analyst Associate (**SC-200**) | US$ 165 | 120 min | [Microsoft Learn / Pearson VUE](https://microsoft.com) |
-| **Google Security Operations** | • Google Cloud Professional Security Operations Engineer | US$ 200 | 120 min | [Google Cloud Certification](https://google.com) |
-| **Cortex XSIAM** | • Palo Alto Networks Certified XSIAM Analyst<br>• Palo Alto Networks Certified XSIAM Engineer | US$ 250 por exame | 90 min | [Palo Alto Networks / Pearson VUE](https://paloaltonetworks.com) |
-| **Securonix Unified Defense** | • Securonix UDS Cyber Defense Analyst<br>• Securonix UDS SaaS Administrator | Sob consulta (cliente/parceiro) | Variável por trilha | [Securonix Academy](https://securonix.com) |
-| **Fortinet FortiSIEM** | • Fortinet FortiSIEM Analyst<br>• Fortinet FortiSIEM Administrator | ~US$ 200 por exame | 60 a 90 min | [Fortinet Training Institute / Pearson VUE](https://fortinet.com) |
-| **Elastic Security / Wazuh** | • **Elastic:** Elastic Certified SIEM Analyst<br>• **Wazuh:** Sem certificação oficial de prova fechada | **Elastic:** US$ 400<br>**Wazuh:** N/A | **Elastic:** 120 min<br>**Wazuh:** N/A | [Elastic Training](https://elastic.co) / [Wazuh Training](https://wazuh.com) |
+| Rapid7 InsightIDR | Rapid7 InsightIDR Certified Specialist | US$ 215 | 120 min | [Rapid7 Academy](https://rapid7.com) |
+| IBM Security QRadar | IBM Certified Associate - QRadar SIEM V7.5 (`C9006200`)<br>IBM Certified Analyst - QRadar SIEM V7.5 (`C1000-162`)<br>Deployment Professional (`C1000-163`) | US$ 200 por exame | 90 min | [IBM Training / Pearson VUE](https://ibm.com) |
+| Splunk (Cisco) | Splunk Certified Cybersecurity Defense Analyst<br>Splunk Certified Cybersecurity Defense Engineer<br>Enterprise Security Certified Admin (Legacy) | US$ 130 por exame | 75 min | [Splunk Certifications / Pearson VUE](https://splunk.com) |
+| CrowdStrike Falcon Next-Gen | CrowdStrike Certified SIEM Analyst (CCSA)<br>CrowdStrike Certified SIEM Engineer (CCSE) | US$ 250 por exame | 90 min | [CrowdStrike University](https://crowdstrike.com) |
+| Microsoft Sentinel | Microsoft Certified: Security Operations Analyst Associate (SC-200) | US$ 165 | 120 min | [Microsoft Learn / Pearson VUE](https://microsoft.com) |
+| Google Security Operations | Google Cloud Professional Security Operations Engineer | US$ 200 | 120 min | [Google Cloud Certification](https://google.com) |
+| Cortex XSIAM | Palo Alto Networks Certified XSIAM Analyst<br>Palo Alto Networks Certified XSIAM Engineer | US$ 250 por exame | 90 min | [Palo Alto Networks / Pearson VUE](https://paloaltonetworks.com) |
+| Securonix Unified Defense | Securonix UDS Cyber Defense Analyst<br>Securonix UDS SaaS Administrator | Sob consulta (cliente/parceiro) | Variável por trilha | [Securonix Academy](https://securonix.com) |
+| Fortinet FortiSIEM | Fortinet FortiSIEM Analyst<br>Fortinet FortiSIEM Administrator | ~US$ 200 por exame | 60 a 90 min | [Fortinet Training Institute / Pearson VUE](https://fortinet.com) |
+| Elastic Security / Wazuh | Elastic Certified SIEM Analyst<br>Wazuh: sem certificação oficial de prova fechada | Elastic: US$ 400<br>Wazuh: N/A | Elastic: 120 min<br>Wazuh: N/A | [Elastic Training](https://elastic.co) / [Wazuh Training](https://wazuh.com) |
 
+## Cloud
 
+| Plataforma | Certificação | Preço | Tempo | Inscrição |
+| :--- | :--- | :--- | :--- | :--- |
+| AWS | AWS Certified Cloud Practitioner (`CLF-C02`) | US$ 100 | 90 min | [AWS Certification / Pearson VUE](https://amazon.com) |
+| Microsoft Azure | Microsoft Certified: Azure Fundamentals (`AZ-900`) | US$ 99 | 45 min | [Microsoft Learn / Pearson VUE](https://microsoft.com) |
+| Google Cloud (GCP) | Cloud Digital Leader | US$ 99 | 90 min | [Google Cloud Certification](https://google.com) |
+| Orca Security | Orca Cloud Camp Ambassador (badge + certificado CPE via workshop prático) | Grátis | 90 min (workshop hands-on) | [Orca Security Cloud Camps](https://orca.security/resources/blog/hands-on-security-skills-at-virtual-cloud-camps/) |
 
-    ├── Certifications
-    │   ├── Certificates_of_Completition
-    │   │   ├── ACADITI
-    │   │   │   ├── Game - HH_Certificado.pdf
-    │   │   │   ├── Hardware Hacking - BadUSB com Attiny85_Certificado.pdf
-    │   │   │   ├── Hardware Hacking - BadUSB RFID_NFC_Certificado.pdf
-    │   │   │   ├── Hardware Hacking - Materiais Utilizados_Certificado.pdf
-    │   │   │   ├── Hardware Hacking - RF433MHz_Certificado.pdf
-    │   │   │   └── Módulo 02 - BadUSB com ATMega32u4_Certificado.pdf
-    │   │   ├── Eventos Brasil
-    │   │   │   └── Roadsec_2022_Certificado Piter Dixon.pdf
-    │   │   ├── FIAP
-    │   │   │   ├── Linux FIAP.png
-    │   │   │   └── Python FIAP.png
-    │   │   ├── Illumio
-    │   │   │   └── Illumio01.pdf
-    │   │   ├── OSINT
-    │   │   │   └── OSINT.pdf
-    │   │   └── Udemy
-    │   │       ├── jpg
-    │   │       │   ├── Curso de Bootstrap - Completo, Prático e Responsivo.jpg
-    │   │       │   ├── Curso de Python Apps para Android, iOS, Linx, Win, e Mac.jpg
-    │   │       │   ├── Curso Programador Web 2.0 Moderno 2022 Python, Django, React.jpg
-    │   │       │   ├── Curso Web Frontend Fundamentos HTML CSS JS + de 10 Projetos.jpg
-    │   │       │   └── Testes funcionais com Selenium WebDriver Do básico ao GRID.jpg
-    │   │       └── PDFS
-    │   │           ├── Curso de Bootstrap - Completo, Prático e Responsivo.pdf
-    │   │           ├── Curso de Python Apps para Android.pdf
-    │   │           ├── Curso Programador Web 2.0 Moderno 2022 Python, Django, React.pdf
-    │   │           ├── Curso Web Frontend Fundamentos HTML, CSS e JS + 10 Projetos.pdf
-    │   │           └── Testes funcionais com Selenium WebDriver Do básico ao GRID.pdf
-    │   └── Certifications
-    │       ├── Cyera
-    │       │   ├── AIFundamentals
-    │       │   │   ├── AI_Fundamental.gif
-    │       │   │   ├── AI_Fundamentals_Badge.png
-    │       │   │   └── Certified Security for AI Fundamentals-2.pdf
-    │       │   ├── Cyera_Data_Defender.pdf
-    │       │   ├── Cyera_Data_Guardian.pdf
-    │       │   └── DSPM-Architect
-    │       │       ├── Architect_Badge.gif
-    │       │       ├── Architect_Badge.png
-    │       │       └── Certified DSPM Architect-1.pdf
-    │       ├── Graduação
-    │       │   └── diploma.pdf
-    │       ├── Idiomas
-    │       │   └── EF SET Certificate.pdf
-    │       ├── readme.txt
-    │       ├── SENTINE1
-    │       │   ├── CLOUD
-    │       │   │   ├── piter-dixon-06762a84-a252-4719-93b0-96820a7900f3-certificate.pdf
-    │       │   │   ├── piter-dixon-3a6c3ff9-a9a5-4de4-b32b-e5b97d8b943a-certificate.pdf
-    │       │   │   ├── piter-dixon-55d242e8-fa8d-4fe1-ade4-430305893140-certificate.pdf
-    │       │   │   ├── piter-dixon-721a24a5-230c-4a46-af8d-445bf07dc9a2-certificate.pdf
-    │       │   │   └── piter-dixon-8ca8d856-f451-4085-a742-1404a5d6e434-certificate.pdf
-    │       │   ├── PRESALES
-    │       │   │   ├── piter-dixon-6fb0dc0f-156b-471e-acfa-2253cafcbfa4-certificate.pdf
-    │       │   │   ├── piter-dixon-7fd0c010-c1a7-4a40-9d7e-1740796473c5-certificate.pdf
-    │       │   │   └── piter-dixon-e0fb0331-3188-4c98-9a5c-3767f9c20540-certificate.pdf
-    │       │   └── SIEM
-    │       │       ├── piter-dixon-3482c2ad-645f-4413-9987-de154310d1c5-certificate.pdf
-    │       │       ├── piter-dixon-80aaaf02-7896-4494-9703-95816032ed02-certificate.pdf
-    │       │       └── piter-dixon-e6ea7487-b587-4398-856f-3f0e7a01da10-certificate.pdf
-    │       ├── Siem
-    │       │   ├── Crowdstrike
-    │       │   ├── Elastic--Wazuh
-    │       │   ├── Google_SecOps
-    │       │   ├── Microsoft Sentinel
-    │       │   ├── Qradar
-    │       │   ├── Rapid7
-    │       │   │   ├── certificate-5k2f4v6egcvp-1797532567-1.pdf
-    │       │   │   ├── certificate-czm492onz8i3-1797540536.pdf
-    │       │   │   ├── certificate-d5sk63v56oyp-1797541298.pdf
-    │       │   │   ├── certificate-gc7khqodjv8t-1797535783.pdf
-    │       │   │   ├── certificate-vtuj8qg6dpay-1797539919.pdf
-    │       │   │   ├── certificate-wcqvhy6tjo7n-1797542957.pdf
-    │       │   │   ├── links.txt
-    │       │   │   ├── RTSP-Foundation_Certification.pdf
-    │       │   │   └── RTSP-InsightIDR_Product_Certification.pdf
-    │       │   └── SPLUNK
-    │       └── The-Secops-Group
-    │           └── Certified--AI-ML--Pentester-(C-AIMLPen).pdf
-    ├── Organization.txt
-    ├── README.md
-    └── TREE.MD
-    └── README.md
+## Misc
+
+| Certificação | Organização | Nível | Preço | Tempo | Inscrição |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| CompTIA Security+ (`SY0-701`) | CompTIA | Entrada | US$ 439 (voucher) | 90 min | [CompTIA / Pearson VUE](https://www.comptia.org/en-us/certifications/security/) |
+| CompTIA CySA+ (`CS0-004`) | CompTIA | Intermediário, SOC e threat hunting | US$ 439 (voucher) | 165 min | [CompTIA / Pearson VUE](https://www.comptia.org/en-us/certifications/cybersecurity-analyst/v4/) |
+| ISC2 Certified in Cybersecurity (CC) | ISC2 | Entrada | US$ 199 + US$ 50/ano (AMF) | 120 min | [ISC2 / Pearson VUE](https://www.isc2.org/certifications/cc) |
+| Blue Team Level 1 (BTL1) | Centri (ex-Security Blue Team) | Entrada a pleno, hands-on SOC/IR | £399 (~US$ 529, curso + 2 tentativas) | 24 horas (prova prática) | [Centri / Security Blue Team](https://www.centri.org/certifications/blue-team-level-1) |
+| CompTIA CASP+ / SecurityX (`CAS-005`) | CompTIA | Avançado | ~US$ 529 (voucher) | 165 min | [CompTIA / Pearson VUE](https://comptia.org) |
+| CISSP | ISC2 | Sênior | US$ 749 + US$ 135/ano (AMF) | 180 min (CAT) | [ISC2 / Pearson VUE](https://isc2.org) |
+
+## Arquivos
+
+Os PDFs e badges ficam em [`Certifications/`](Certifications/). A árvore completa está em [`TREE.MD`](TREE.MD).
